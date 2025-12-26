@@ -1,0 +1,12 @@
+- [x] Transform game into Rock-Paper-Scissors simulation inspired by provided image
+- [x] Create Entity class for moving Rock, Paper, Scissors entities with collision detection
+- [x] Implement random movement for AI entities with wall bouncing
+- [x] Add conversion logic: Rock beats Scissors, Scissors beats Paper, Paper beats Rock
+- [x] Add population counters displaying live counts of each entity type
+- [x] Implement player-controlled entity with WASD/arrow key movement
+- [x] Create menu screen with emoji buttons for weapon selection
+- [x] Add win/lose conditions: win if player's type dominates, lose if player entity is defeated
+- [x] Add game over screen with play again and quit options
+- [x] Use emojis (🪨 for Rock, 📄 for Paper, ✂️ for Scissors) for visual representation
+- [x] Highlight player entity with golden circle
+- [x] Fix syntax errors and corrupted file content
