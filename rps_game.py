@@ -17,7 +17,7 @@ Controls:
 - Gameplay: WASD or arrow keys to move
 - Game Over: Click Play Again or Quit
 
-Author: [Your Name]
+Author: Beno  Limaro Stephanie
 License: MIT
 """
 
